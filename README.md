@@ -47,6 +47,34 @@ git branch -m main  # Rename default branch to main
 - `index`: Staging area information
 - `hooks/`: Git hook scripts
 
+## Section 2: Making Your First Commit
+
+### 2.1 Tracking Files
+
+**Commands used to stage and commit the file:**
+```bash
+git add README.md
+git commit -m "Initial commit: Add README with Git fundamentals documentation"
+```
+
+**Difference between staging and committing:**
+- **Staging**: Prepares files for commit by adding them to the staging area (index)
+- **Committing**: Saves the staged changes to the local repository with a commit message
+
+### 2.2 Modifying Files
+
+**How to check repository status after modifying files:**
+```bash
+git status
+```
+
+**Writing meaningful commit messages:**
+- Use present tense ("Add feature" not "Added feature")
+- Keep first line under 50 characters
+- Use imperative mood
+- Be descriptive but concise
+- Example: "Add user authentication system"
+
 ---
 
 *This README will be updated as we progress through each section of the exercises.*
