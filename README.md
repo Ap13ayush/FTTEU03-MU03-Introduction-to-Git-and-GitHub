@@ -111,6 +111,49 @@ git merge feature-branching
 - No merge commit is created for fast-forward merges
 - Working directory is updated with merged changes
 
+## Section 6: Git Status and Logs
+
+### 6.1 Checking Repository Status
+
+**Command used:**
+```bash
+git status
+```
+
+**Information displayed by git status:**
+- Current branch name
+- Staging area status (files ready to commit)
+- Working directory status (modified files)
+- Untracked files
+- Ahead/behind status compared to remote branch
+
+**How to identify untracked files:**
+- Listed under "Untracked files:" section in `git status`
+- Shown in red color (if color is enabled)
+- Files that Git is not currently tracking
+
+### 6.2 Viewing Commit History
+
+**Commands used:**
+```bash
+git log                    # Detailed commit history
+git log --oneline         # Concise one-line format
+git log --graph           # Visual branch representation
+git log -n 5              # Show last 5 commits
+```
+
+**Details shown in commit history:**
+- Commit hash (SHA-1)
+- Author name and email
+- Commit timestamp
+- Commit message
+- Branch information
+
+**Concise version of commit history:**
+- Use `git log --oneline` for short format
+- Shows abbreviated hash and commit message only
+- Example: `a7424ad Add Section 5: Basic Branching documentation`
+
 ---
 
 *This README will be updated as we progress through each section of the exercises.*
