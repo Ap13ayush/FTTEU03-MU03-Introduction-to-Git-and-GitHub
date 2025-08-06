@@ -154,6 +154,48 @@ git log -n 5              # Show last 5 commits
 - Shows abbreviated hash and commit message only
 - Example: `a7424ad Add Section 5: Basic Branching documentation`
 
+## Section 7: Staging and Unstaging
+
+### 7.1 Unstaging Changes
+
+**Commands used:**
+```bash
+git add test-file.txt      # Stage the file
+git reset test-file.txt    # Unstage the file
+```
+
+**Command to unstage files:**
+- `git reset <filename>` - Unstage specific file
+- `git reset` - Unstage all staged files
+- `git restore --staged <filename>` - Modern alternative
+
+**How to verify file is no longer staged:**
+```bash
+git status
+```
+- File moves from "Changes to be committed" section
+- Back to "Untracked files" or "Changes not staged for commit"
+
+### 7.2 Discarding Changes
+
+**Command used:**
+```bash
+git checkout -- <filename>
+# Or modern alternative:
+git restore <filename>
+```
+
+**What happens when using git checkout to discard changes:**
+- Reverts file to last committed state
+- All local modifications are permanently lost
+- File contents are restored from HEAD commit
+
+**Can this command be undone:**
+- **NO** - This command cannot be undone
+- Local changes are permanently lost
+- Always ensure you don't need the changes before discarding
+- Consider stashing (`git stash`) instead if you might need changes later
+
 ---
 
 *This README will be updated as we progress through each section of the exercises.*
