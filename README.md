@@ -196,6 +196,161 @@ git restore <filename>
 - Always ensure you don't need the changes before discarding
 - Consider stashing (`git stash`) instead if you might need changes later
 
+## Section 3: Working with Remote Repositories
+
+### 3.1 Connecting to GitHub
+
+**Command to add a remote repository:**
+```bash
+git remote add origin https://github.com/Ap13ayush/FTTEU03-MU03-Introduction-to-Git-and-GitHub.git
+```
+
+**How to check if remote repository is linked successfully:**
+```bash
+git remote -v                    # Show all remotes
+git remote show origin           # Detailed remote info
+```
+
+### 3.2 Pushing Changes
+
+**Commands used:**
+```bash
+git push -u origin main          # First push with upstream
+git push                         # Subsequent pushes
+```
+
+**Branch pushed to remote repository:**
+- The `main` branch was pushed to the remote repository
+- `-u` flag sets upstream tracking for future pushes
+
+**How to view changes in GitHub repository:**
+- Visit the repository URL in web browser
+- Check commit history, files, and branches
+- View README.md rendering on GitHub
+
+## Section 8: Creating Public and Private Repositories
+
+### 8.1 Public Repository
+
+**Who can access a public repository:**
+- Anyone on the internet
+- All GitHub users
+- Search engines can index the content
+- No GitHub account required to view
+
+**How to clone a public repository:**
+```bash
+git clone https://github.com/username/repo-name.git
+git clone git@github.com:username/repo-name.git  # SSH
+```
+
+### 8.2 Private Repository
+
+**Who can access a private repository:**
+- Only the repository owner
+- Explicitly invited collaborators
+- Organization members (if applicable)
+- Requires authentication to access
+
+**How to share access to a private repository:**
+- Go to repository Settings → Manage access
+- Click "Invite a collaborator"
+- Enter username or email
+- Choose permission level (Read, Write, Admin)
+
+## Section 9: Resolving Common Issues
+
+### 9.1 Recovering Lost Changes
+
+**What git commit -a does:**
+```bash
+git commit -a -m "message"
+```
+- Stages all tracked files that have modifications
+- Does NOT stage untracked files
+- Commits in a single command
+- Equivalent to: `git add -u && git commit`
+
+**Why verify staged changes before committing:**
+- Ensure only intended changes are included
+- Avoid committing debugging code or secrets
+- Maintain clean, logical commit history
+- Prevent accidental inclusion of temporary files
+
+### 9.2 Undoing the Last Commit
+
+**Command used:**
+```bash
+git reset --soft HEAD~1
+```
+
+**Difference between git reset options:**
+- `--soft`: Keeps changes staged and in working directory
+- `--mixed` (default): Keeps changes in working directory, unstages them
+- `--hard`: Completely removes changes (DESTRUCTIVE)
+
+**When to use --soft instead of --hard:**
+- Want to modify the commit message
+- Need to add more changes to the commit
+- Want to split one commit into multiple commits
+- Safe option that preserves your work
+
+## Section 10: Practice Collaboration
+
+### 10.1 Collaborating on Shared Repository
+
+**Purpose of forking a repository:**
+- Create personal copy of someone else's repository
+- Make changes without affecting original
+- Propose changes through pull requests
+- Learn from and experiment with existing code
+
+**Steps to create and merge a pull request:**
+1. Fork the repository
+2. Clone your fork locally
+3. Create a feature branch
+4. Make changes and commit
+5. Push changes to your fork
+6. Create pull request on GitHub
+7. Code review and discussion
+8. Merge pull request
+
+### 10.2 Pulling Changes
+
+**Command used:**
+```bash
+git pull origin main
+```
+
+**What happens if local branch has diverged:**
+- Git attempts to merge automatically
+- If successful, creates a merge commit
+- If conflicts exist, merge stops and requires resolution
+- May result in a "merge conflict" state
+
+**How to resolve conflicts during pull:**
+1. Git marks conflicted files
+2. Open files and resolve conflicts manually
+3. Remove conflict markers (`<<<<<<<`, `=======`, `>>>>>>>`)
+4. Stage resolved files: `git add <filename>`
+5. Complete merge: `git commit`
+6. Alternative: `git pull --rebase` for cleaner history
+
 ---
 
-*This README will be updated as we progress through each section of the exercises.*
+## Summary
+
+This repository demonstrates all fundamental Git and GitHub concepts including:
+- Repository initialization and configuration
+- File tracking, staging, and committing
+- Branching and merging strategies
+- Remote repository management
+- Status checking and history viewing
+- Change management and conflict resolution
+- Collaboration workflows and best practices
+
+**Total Commits Created:** 6
+**Branches Demonstrated:** main, feature-branching
+**Key Git Commands Covered:** 25+
+
+*All exercises completed successfully! 🎉*
