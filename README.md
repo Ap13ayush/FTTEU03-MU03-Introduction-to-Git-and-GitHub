@@ -75,6 +75,42 @@ git status
 - Be descriptive but concise
 - Example: "Add user authentication system"
 
+## Section 5: Basic Branching
+
+### 5.1 Creating a Branch
+
+**Commands used:**
+```bash
+git branch feature-branching
+git checkout feature-branching
+```
+
+**Purpose of creating branches in Git:**
+- Isolate feature development from main codebase
+- Enable parallel development
+- Allow experimentation without affecting stable code
+- Facilitate code review and collaboration
+
+**How to list all branches in a repository:**
+```bash
+git branch --list
+git branch -a  # includes remote branches
+```
+
+### 5.2 Merging Branches
+
+**Command to merge branches:**
+```bash
+git checkout main
+git merge feature-branching
+```
+
+**What happens if there are no conflicts during merge:**
+- Git performs a "fast-forward" merge if possible
+- Changes are automatically integrated
+- No merge commit is created for fast-forward merges
+- Working directory is updated with merged changes
+
 ---
 
 *This README will be updated as we progress through each section of the exercises.*
